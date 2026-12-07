@@ -1,4 +1,3 @@
-README.md
 # Log Intrusion Engine (C + MySQL)
 
 A modular C command-line intrusion detection engine for Windows that parses web access logs, tracks per-IP activity in MySQL 8.0, evaluates intrusion rules, and exports CSV reports.
